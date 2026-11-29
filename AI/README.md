@@ -1,4 +1,6 @@
-# [AI 是什么](What_Is_AI.md)
+# AI—— 一次新的技术革命
+
+## [AI 是什么](What_Is_AI.md)
 - [AI时代的强者](AI时代的强者.md)
 - 
 # [应用AI 的三个层次](Three_Levels.md)
