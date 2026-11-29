@@ -1,3 +1,8 @@
 title: Applied AI 专栏
-description: 人工智能应用与实践笔记
+description: AI与人生
 theme: minima
+
+header_pages:
+  - AI/README.md
+  - IT/README.md
+  - life/README.md
