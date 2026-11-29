@@ -1,3 +1,7 @@
+---
+layout: page
+title: AI时代的强者
+---
 *AI时代的强者*
 AI/
 #*User prompt: https://www.youtube.com/watch?v=JOWOG6X5m-o 这个视频信息量很大，基本观点是什么？你觉得有道理吗？*
