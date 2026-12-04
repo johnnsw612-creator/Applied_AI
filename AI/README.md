@@ -9,6 +9,8 @@
 - [AI 教我学 AI](ai_teach_ai)
 - [AI 教我用电脑](ai_teach_pc)
 - [AI鄙视链](https://johnnsw612-creator.github.io/Applied_AI/AI/AI%E9%84%99%E8%A7%86%E9%93%BE)
+- [我与AI聊读书](读书.md)
+
   
 ## [一件大事正在发生](SomethingBigIsHappenning)
 ## [学习AI 的参考资料](Reference)
