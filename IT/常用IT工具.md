@@ -8,10 +8,9 @@
   基础免费空间约 1GB，单次上传文件的大小上限通常为 25 MB。
   有严格的账号隔离、双因素认证（2FA）、文件夹分级管理以及完整导出备份机制，适合长期安全存放敏感笔记、表格和文稿。
 
-- 带格式的文档、Markdown 笔记或清单: [anotepad.com](https://anotepad.com/)
+- 临时笔记（不保密）: [anotepad.com](https://anotepad.com/)
 
-富文本、Markdown、待办、表格、白板、导出 Word/PDF
-
+带格式的文档、Markdown 笔记或清单,功能丰富（富文本、Markdown、待办、表格、白板、导出 Word/PDF）
 基础免费带广告
   
 ### 纯本地知识库：Obsidian 
