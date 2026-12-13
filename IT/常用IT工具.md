@@ -10,5 +10,7 @@
 
 - 带格式的文档、Markdown 笔记或清单: [anotepad.com](https://anotepad.com/)
 
+功能非常丰富：富文本、Markdown、待办、表格、白板、导出 Word/PDF
+基础免费带广告
   
 ### 纯本地知识库：Obsidian 
